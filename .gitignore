@@ -1,0 +1,20 @@
+# Rust / Soroban
+target/
+
+# Node / Vite
+node_modules/
+dist/
+.wrangler/
+
+# Local config and secrets — never commit
+.env
+.env.*
+!.env.example
+*.local
+.stellar/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+*.log

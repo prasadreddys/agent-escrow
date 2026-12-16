@@ -1,0 +1,4 @@
+/* Base reset only; the app theme lives in App.css. */
+body {
+  margin: 0;
+}

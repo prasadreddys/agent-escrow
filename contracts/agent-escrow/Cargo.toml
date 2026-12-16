@@ -1,0 +1,17 @@
+[package]
+name = "agent-escrow"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "MIT"
+description = "Milestone escrow for AI-agent work on Soroban"
+
+[lib]
+crate-type = ["lib", "cdylib"]
+doctest = false
+
+[dependencies]
+soroban-sdk = { workspace = true }
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
